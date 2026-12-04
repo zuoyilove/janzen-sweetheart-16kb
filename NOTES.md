@@ -9,7 +9,11 @@ Verified free before building: entry_fee=null, can_submit=true,
 entries_made=0. Repo: https://github.com/zuoyilove/janzen-sweetheart-16kb
 Commit (entry code): `5583874827592ca1e83cc90f70f8e75107caf140`
 (first commit; final HEAD after NOTES fill-in recorded below).
-Final HEAD: TBD — filled after push, see "Push verification".
+Final HEAD: `3b3393dea01edfdfda40c06b8ee6a7c58013813c` at push time —
+local `git rev-parse HEAD` and `git ls-remote origin HEAD` both
+returned this value. A later NOTES-only commit does not change main.py
+(md5 `ba6b32ee46dfcf99d977f9353550861c`); the submit `--commit` must
+still be taken from `git ls-remote` at submit time, not from this file.
 Referral code (this account's own): `dcz81z7d`.
 Owner wallet: `12Tq77dBJv4oJ4m4Tuapkbm7w7gFop8r5KFpEDVknZqB`.
 
