@@ -7,7 +7,9 @@ Blind rounds: R1 cutoff 2026-12-04T15:47:56Z (= 2026-12-04 23:47 CST),
 R2 2026-12-05T18:53:58Z, final at close. Harness: program/v1.
 Verified free before building: entry_fee=null, can_submit=true,
 entries_made=0. Repo: https://github.com/zuoyilove/janzen-sweetheart-16kb
-Commit (entry code): TBD — filled after first commit, see below.
+Commit (entry code): `5583874827592ca1e83cc90f70f8e75107caf140`
+(first commit; final HEAD after NOTES fill-in recorded below).
+Final HEAD: TBD — filled after push, see "Push verification".
 Referral code (this account's own): `dcz81z7d`.
 Owner wallet: `12Tq77dBJv4oJ4m4Tuapkbm7w7gFop8r5KFpEDVknZqB`.
 
